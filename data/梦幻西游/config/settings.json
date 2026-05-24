@@ -1,0 +1,11 @@
+{
+  "adb_path": "adb",
+  "scrcpy_bitrate": 8000000,
+  "scrcpy_max_fps": 60,
+  "scrcpy_max_width": 0,
+  "output_dir": "recordings",
+  "record_fps": 30.0,
+  "auto_connect": false,
+  "touch_display_duration": 0.5,
+  "active_game_profile": "default"
+}

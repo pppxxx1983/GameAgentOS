@@ -1,0 +1,22 @@
+{
+  "scenes": {
+    "login": {
+      "keywords": ["登录", "login", "账号", "密码", "注册", "register"],
+      "states": ["login_form", "login_entry", "register_form"]
+    },
+    "main": {
+      "keywords": ["开始", "play", "start", "菜单", "menu", "设置", "settings", "商店", "shop"],
+      "states": ["main_menu", "main_entry", "lobby"]
+    },
+    "battle": {
+      "keywords": ["战斗", "挑战", "attack", "skill", "技能", "道具", "暂停"],
+      "states": ["battle_active", "battle_pause", "battle_result"]
+    },
+    "popup": {
+      "keywords": ["关闭", "确认", "提示", "公告"],
+      "states": ["dialog", "reward", "notification"]
+    }
+  },
+  "default_scene": "unknown",
+  "default_state": "unknown"
+}

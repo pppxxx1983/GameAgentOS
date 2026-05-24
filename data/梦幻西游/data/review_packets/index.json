@@ -1,0 +1,47 @@
+{
+  "pkt_f9cec1a9_1779008408": {
+    "packet_id": "pkt_f9cec1a9_1779008408",
+    "segment_id": "seg_069aa7a0_1779008408",
+    "status": "pending",
+    "created_at": 1779008408.6388943,
+    "updated_at": 1779008408.6388943,
+    "packet_dir": "pending\\pkt_f9cec1a9_1779008408",
+    "manifest_file": "pending\\pkt_f9cec1a9_1779008408\\manifest.json",
+    "representative_image": "pending\\pkt_f9cec1a9_1779008408\\representative.jpg",
+    "segment": {
+      "segment_id": "seg_069aa7a0_1779008408",
+      "start_frame_id": "frm_1779008407.982407_0f343b09",
+      "end_frame_id": "frm_1779008408.526691_0f343b09",
+      "representative_frame_id": "frm_1779008408.142707_0f343b09",
+      "duration_frames": 11,
+      "avg_diff": 0.0156,
+      "phase": "stable",
+      "frame_ids": [
+        "frm_1779008407.982407_0f343b09",
+        "frm_1779008408.014982_0f343b09",
+        "frm_1779008408.046510_0f343b09",
+        "frm_1779008408.064155_0f343b09",
+        "frm_1779008408.110753_0f343b09",
+        "frm_1779008408.142707_0f343b09",
+        "frm_1779008408.287580_0f343b09",
+        "frm_1779008408.351639_0f343b09",
+        "frm_1779008408.399913_0f343b09",
+        "frm_1779008408.494924_0f343b09",
+        "frm_1779008408.526691_0f343b09"
+      ],
+      "device": "emulator-5554",
+      "display_width": 900,
+      "display_height": 1600
+    },
+    "notes": [
+      {
+        "time": 1779008408.6388943,
+        "source": "stable_segment",
+        "event": "created",
+        "device": "emulator-5554",
+        "display_width": 900,
+        "display_height": 1600
+      }
+    ]
+  }
+}

@@ -1,0 +1,367 @@
+{
+  "game_name": "梦幻西游",
+  "design_resolution": [
+    1080,
+    2400
+  ],
+  "elements": {
+    "avatar_icon": {
+      "rect": [
+        0.84,
+        0.0,
+        1.0,
+        0.18
+      ],
+      "template": "avatar_icon.png",
+      "threshold": 0.85,
+      "description": "右上角玩家头像"
+    },
+    "chat_panel": {
+      "rect": [
+        0.0,
+        0.7,
+        0.35,
+        1.0
+      ],
+      "template": "chat_panel.png",
+      "threshold": 0.8,
+      "description": "左下角聊天面板"
+    },
+    "action_buttons": {
+      "rect": [
+        0.78,
+        0.65,
+        1.0,
+        1.0
+      ],
+      "template": "action_buttons.png",
+      "threshold": 0.8,
+      "description": "右下角操作按钮区"
+    },
+    "close_button": {
+      "rect": [
+        0.9,
+        0.02,
+        0.98,
+        0.1
+      ],
+      "template": "close_button.png",
+      "threshold": 0.85,
+      "description": "通用关闭按钮（右上角）"
+    },
+    "back_button": {
+      "rect": [
+        0.02,
+        0.02,
+        0.12,
+        0.1
+      ],
+      "template": "back_button.png",
+      "threshold": 0.85,
+      "description": "通用返回按钮（左上角）"
+    },
+    "hp_bar_self": {
+      "rect": [
+        0.02,
+        0.02,
+        0.3,
+        0.08
+      ],
+      "template": "hp_bar_self.png",
+      "threshold": 0.8,
+      "description": "自己血条"
+    },
+    "skill_buttons": {
+      "rect": [
+        0.65,
+        0.75,
+        0.98,
+        0.98
+      ],
+      "template": "skill_buttons.png",
+      "threshold": 0.8,
+      "description": "技能按钮区域"
+    },
+    "enemy_hp": {
+      "rect": [
+        0.3,
+        0.02,
+        0.7,
+        0.08
+      ],
+      "template": "enemy_hp.png",
+      "threshold": 0.75,
+      "description": "敌人/Boss 血条"
+    },
+    "auto_battle_button": {
+      "rect": [
+        0.85,
+        0.15,
+        0.98,
+        0.25
+      ],
+      "template": "auto_battle.png",
+      "threshold": 0.8,
+      "description": "自动战斗按钮"
+    },
+    "menu_grid": {
+      "rect": [
+        0.05,
+        0.15,
+        0.95,
+        0.85
+      ],
+      "template": "menu_grid.png",
+      "threshold": 0.75,
+      "description": "菜单网格布局"
+    },
+    "tab_buttons": {
+      "rect": [
+        0.1,
+        0.1,
+        0.9,
+        0.18
+      ],
+      "template": "tab_buttons.png",
+      "threshold": 0.75,
+      "description": "顶部 Tab 按钮"
+    },
+    "popup_mask": {
+      "rect": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "template": "popup_mask.png",
+      "threshold": 0.7,
+      "description": "弹窗遮罩层（半透明黑色）"
+    },
+    "confirm_button": {
+      "rect": [
+        0.35,
+        0.75,
+        0.65,
+        0.85
+      ],
+      "template": "confirm_button.png",
+      "threshold": 0.8,
+      "description": "确认/确定按钮"
+    },
+    "cancel_button": {
+      "rect": [
+        0.15,
+        0.75,
+        0.45,
+        0.85
+      ],
+      "template": "cancel_button.png",
+      "threshold": 0.8,
+      "description": "取消按钮"
+    },
+    "loading_spinner": {
+      "rect": [
+        0.4,
+        0.4,
+        0.6,
+        0.6
+      ],
+      "template": "loading_spinner.png",
+      "threshold": 0.7,
+      "description": "Loading 转圈图标"
+    },
+    "loading_text": {
+      "rect": [
+        0.3,
+        0.6,
+        0.7,
+        0.7
+      ],
+      "template": "loading_text.png",
+      "threshold": 0.75,
+      "description": "Loading 文字提示"
+    },
+    "login_input": {
+      "rect": [
+        0.2,
+        0.35,
+        0.8,
+        0.5
+      ],
+      "template": "login_input.png",
+      "threshold": 0.8,
+      "description": "登录输入框区域"
+    },
+    "login_button": {
+      "rect": [
+        0.3,
+        0.55,
+        0.7,
+        0.65
+      ],
+      "template": "login_button.png",
+      "threshold": 0.85,
+      "description": "登录按钮"
+    },
+    "server_list": {
+      "rect": [
+        0.1,
+        0.2,
+        0.9,
+        0.8
+      ],
+      "template": "server_list.png",
+      "threshold": 0.75,
+      "description": "服务器列表"
+    }
+  },
+  "screens": {
+    "login": {
+      "required": [
+        "login_input",
+        "login_button"
+      ],
+      "min_match": 2,
+      "description": "登录界面"
+    },
+    "server_select": {
+      "required": [
+        "server_list"
+      ],
+      "min_match": 1,
+      "description": "选区/选服界面"
+    },
+    "loading_update": {
+      "required": [
+        "loading_spinner",
+        "loading_text"
+      ],
+      "min_match": 1,
+      "description": "资源更新/加载中"
+    },
+    "main_city": {
+      "required": [
+        "avatar_icon",
+        "chat_panel",
+        "action_buttons"
+      ],
+      "min_match": 2,
+      "description": "主城/自由地图"
+    },
+    "battle": {
+      "required": [
+        "hp_bar_self",
+        "skill_buttons"
+      ],
+      "min_match": 2,
+      "description": "战斗中"
+    },
+    "battle_result": {
+      "required": [
+        "confirm_button",
+        "close_button"
+      ],
+      "min_match": 1,
+      "description": "战斗结算界面"
+    },
+    "menu_backpack": {
+      "required": [
+        "menu_grid",
+        "close_button",
+        "tab_buttons"
+      ],
+      "min_match": 2,
+      "description": "背包/菜单界面"
+    },
+    "menu_settings": {
+      "required": [
+        "tab_buttons",
+        "close_button"
+      ],
+      "min_match": 2,
+      "description": "设置界面"
+    },
+    "popup_notice": {
+      "required": [
+        "popup_mask",
+        "confirm_button"
+      ],
+      "min_match": 2,
+      "description": "公告/提示弹窗"
+    },
+    "popup_revive": {
+      "required": [
+        "popup_mask",
+        "confirm_button",
+        "cancel_button"
+      ],
+      "min_match": 2,
+      "description": "复活确认弹窗"
+    }
+  },
+  "transitions": {
+    "login": [
+      "server_select",
+      "loading_update",
+      "popup_notice"
+    ],
+    "server_select": [
+      "loading_update",
+      "login",
+      "popup_notice"
+    ],
+    "loading_update": [
+      "main_city",
+      "battle",
+      "login"
+    ],
+    "main_city": [
+      "battle",
+      "menu_backpack",
+      "menu_settings",
+      "popup_notice",
+      "loading_update"
+    ],
+    "battle": [
+      "battle_result",
+      "popup_revive",
+      "main_city"
+    ],
+    "battle_result": [
+      "main_city",
+      "battle",
+      "popup_notice"
+    ],
+    "popup_revive": [
+      "battle",
+      "main_city"
+    ],
+    "menu_backpack": [
+      "main_city",
+      "popup_notice"
+    ],
+    "menu_settings": [
+      "main_city"
+    ],
+    "popup_notice": [
+      "main_city",
+      "battle",
+      "battle_result",
+      "login",
+      "server_select",
+      "menu_backpack"
+    ],
+    "unknown": [
+      "login",
+      "server_select",
+      "loading_update",
+      "main_city",
+      "battle",
+      "battle_result",
+      "menu_backpack",
+      "menu_settings",
+      "popup_notice",
+      "popup_revive"
+    ]
+  }
+}

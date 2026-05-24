@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+wheels/
+.installed.cfg
+*.egg-link
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.cursorrules
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Recordings (large video files)
+recordings/
+*.mp4
+*.avi
+*.mkv
+
+# Debug output / temp images
+game_ai_recognizer/storage/debug/
+game_ai_recognizer/storage/results/
+game_ai_recognizer/storage/temp/
+scrcpy_tool/storage/
+
+# Logs
+*.log
+logs/
+
+# Sensitive config (API keys, etc.)
+.env
+*.secret
+config/secrets.json
+
+# pip install typo artifacts
+=*
+
+# Data - review packets (large binary/image data)
+data/*/data/review_packets/pending/
